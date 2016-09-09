@@ -1,0 +1,6 @@
+- [Chapitre 2 : HTML](#chapitre-2-html)
+	- [Historique](#historique)
+	- [html 5](#html-5)
+	- [Élements sémantiques](#lements-smantiques)
+		- [balises sectionnantes](#balises-sectionnantes)
+			- [Exemple](#exemple)
