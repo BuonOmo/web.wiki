@@ -6,8 +6,9 @@ Création en 1991 de l’HTML 1.0 par.
 HTML 3.2 est la première version standardisée par W3C
 L’HTML 4.01 (1997) est la plus connue, elle est la première à implémenter des feuilles de styles CSS. HTML 5 à été développé par des companies influentes, et non par le W3C, qui à abandonné suite à XHTML 2.0.
 
-## html 5[^tableauPeriodique]
+## html 5
 
+Voir le tableau periodique des élements[^tableauPeriodique].
 
 HTML 5.0 apporte de nombreuses modifications :
 - Nouveaux élément (balises) sémantiques
@@ -103,8 +104,31 @@ Les balises `<section>`, `<aside>`, .. , sont des balises sectionnantes. Deux ba
 >         2. Une sous-section
 >     3. Une autre sous-section!
 
+### Élements `<div>` et `<span>`
+
+div est affiché en bloc et span est affiché inline. Ces balises **ne sont pas sectionnantes**
+
+### Formulaires
+
+Les éléments les plus importants :
+
+balise | attribut | description
+------ | -------- | -------------
+form   | method   | permet de specifier la méthode HTTP
+input  | type     | type du contenu, peut aussi être `submit`
+input  | name     | nom du champ
+input  | required |
+input  | pattern  | Validation syntaxique, _ex:_ `pattern="\([0-9]{3}\)[0-9]{3}-[0-9]{4}"`
+input  | oninput  | permet une validation syntaxique par exemple.
+
+HTML5 permet une validation automatique, personnalisable.
+
+## Conclusion
 
 [^aideMemoire]: Un aide-mémoire très complet est disponible sur [moodle](https://moodle.polymtl.ca/pluginfile.php/248294/mod_resource/content/3/aidememoire.pdf)
+
 [^localStorage]: Voir l’[exemple de vuejs](https://github.com/vuejs/vue/blob/dev/examples/todomvc/js/store.js).
+
 [^sessionStorage]: Stockage en session, voir [documentation mdn](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage).
+
 [^tableauPeriodique]: Le tableau periodique des élements html 5 est disponible [ici](https://madebymike.com.au/html5-periodic-table/)
